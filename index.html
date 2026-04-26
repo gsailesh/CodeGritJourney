@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CodeGrit Journey</title>
+  <meta name="description" content="My journey through coding, agentic workflows, and machine learning.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fira+Code&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./index.css">
+</head>
+<body>
+  <header>
+    <h1 id="logo">CodeGrit Journey</h1>
+    <nav>
+      <a href="#posts" id="home-link">Home</a>
+      <a href="https://github.com/gsailesh/CodeGrit" target="_blank">GitHub</a>
+    </nav>
+  </header>
+
+  <main>
+    <div id="home-view">
+      <div id="post-list">
+        <!-- Posts injected by JS -->
+      </div>
+    </div>
+    <div id="post-view" style="display: none;">
+      <button class="back-btn" id="back-btn">← Back to Posts</button>
+      <article id="content">
+        <!-- Markdown content injected here -->
+      </article>
+    </div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/dompurify@3.0.5/dist/purify.min.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
